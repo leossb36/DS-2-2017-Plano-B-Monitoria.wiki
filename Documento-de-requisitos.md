@@ -2,15 +2,15 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
-18/08/2017 | 0.1| Criação do documento | Leonardo Dos Santos, João Vitor Ramos, Lucas Gomes, Thiago Ferreira, Vinícius Edwardo, Davi Dantas |
+10/09/2017 | 0.1| Criação do documento | Leonardo Dos Santos, João Vitor Ramos, Lucas Gomes, Thiago Ferreira, Vinícius Edwardo, Davi Dantas |
 
 ------------------------------------
 
-1. [Introdução](#1introdu%C3%A7%C3%A3o)
-2. [Descrição geral do sistema](#2descri%C3%A7%C3%A3o-geral-do-sistema)
-3. [Requisitos funcionais](#3-requisitos-funcionais)
-4. [Requisitos não-funcionais](#4requisitos-n%C3%A3o-funcionais)
-5. [Referências bibliográficas](#5refer%C3%AAncias-bibliogr%C3%A1ficas)
+ 1. [Introdução](#1introdu%C3%A7%C3%A3o)<br />
+ 2. [Descrição geral do sistema](#2descri%C3%A7%C3%A3o-geral-do-sistema)<br />
+ 3. [Requisitos funcionais](#3-requisitos-funcionais)<br />
+ 4. [Requisitos não-funcionais](#4requisitos-n%C3%A3o-funcionais)<br />
+ 5. [Referências bibliográficas](#5refer%C3%AAncias-bibliogr%C3%A1ficas)<br />
 
 ------------------------------------
 
@@ -23,14 +23,16 @@ Além desta seção introdutória, as seções seguintes estão organizadas como
 3. 	Seção 4 – Requisitos não-funcionais: Específica alguns dos requisitos não funcionais do sistema, divididos em requisitos de usabilidade, desempenho e requisitos de hardware e software.<br />
 4. 	Seção 5 – Referências: Apresenta referências para outros documentos utilizados para a confecção deste documento.<br />
 #### 1.2 Convenções, termos e abreviações
+
 RF: Requisito funcional
 RNF: Requisito não funcional
+
 ###### 1.2.1     Identificação dos requisitos
 Por convenção, a referência a requisitos é feita através do nome da subseção onde eles estão descritos, seguidos do identificador do requisito, de acordo com a especificação a seguir:<br />
 [nome da subseção. identificador do requisito]<br />
 
-Por exemplo, o requisito funcional [Recuperação de dados.RF016] deve estar descrito em uma subseção chamada “Recuperação de dados”, em um bloco identificado pelo número [RF016]. Já o requisito não-funcional [Confiabilidade.NF008] deve estar descrito na seção de requisitos não-funcionais de Confiabilidade, em um bloco identificado por [NF008].
-Os requisitos devem ser identificados com um identificador único. A numeração inicia com o identificador [RF001] ou [NF001] e prossegue sendo incrementada à medida que forem surgindo novos requisitos.<br />
+Por exemplo, o requisito funcional [Recuperação de dados.RF016] deve estar descrito em uma subseção chamada “Recuperação de dados”, em um bloco identificado pelo número [RF016]. Já o requisito não-funcional [Confiabilidade.NF08] deve estar descrito na seção de requisitos não-funcionais de Confiabilidade, em um bloco identificado por [NF08].
+Os requisitos devem ser identificados com um identificador único. A numeração inicia com o identificador [RF01] ou [NF01] e prossegue sendo incrementada à medida que forem surgindo novos requisitos.<br />
 
 ###### 1.2.2     Prioridades dos requisitos
 Para estabelecer a prioridade dos requisitos, nas seções 3 e 4, foram adotadas as denominações “essencial”, “importante” e “desejável”.
@@ -39,6 +41,7 @@ Para estabelecer a prioridade dos requisitos, nas seções 3 e 4, foram adotadas
 7. 	Desejável é o requisito que não compromete as funcionalidades básicas do sistema, isto é, o sistema pode funcionar de forma satisfatória sem ele. Requisitos desejáveis podem ser deixados para versões posteriores do sistema, caso não haja tempo hábil para implementá-los na versão que está sendo especificada.
 
 ### 2.Descrição geral do sistema
+
 O WebApp da Plano B Monitoria será criado por meio da linguagem Ruby utilizando o Framework Rails para a criação da aplicação. O app deverá atender os requisitos funcionais estabelecidos pelo cliente para o site, aonde, este disponibiliza a função de criação, exclusão,edição e visualização de serviços para os administradores. Também será disponibilizado a funcionalidade de orçamentos para clientes e também a possibilidade de entrar em contato com o fornecedor do serviço oferecido no site, dando também capacidades administrativas gerais ao administrador. O sistema apresentará informações sobre a empresa e alguns fatos relevantes quanto aos serviços oferecidos pela mesma. Os sistema utilizará a armazenagem de dados por meio do banco oferecido pela plataforma Rails, devendo, este como todo, atingir todos os requisitos não funcionais, que incluem, agilidade no acesso e interface amigável e intuitiva ao usuário.
 
 ### 3. Requisitos funcionais 
