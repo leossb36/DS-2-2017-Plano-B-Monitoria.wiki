@@ -2,12 +2,12 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
-10/09/2017 | 0.1| Criação do documento | Leonardo Dos Santos, João Vitor Ramos, Lucas Gomes, Thiago Ferreira, Vinícius Edwardo, Davi Dantas |
+15/09/2017 | 0.1| Criação do documento | João Vitor Ramos |
 
 ------------------------------------
 
  1. [Introdução](#1introdu%C3%A7%C3%A3o)<br />
- 2. ![Project Model Canvas](https://github.com/leossb36/DS-2-2017-Plano-B-Monitoria/wiki/Project-Model-Canvas#2-project-model-canvas)
+ 2. [Project Model Canvas](#2project-model-canvas)
  3. [Referências bibliográficas](#2refer%C3%AAncias-bibliogr%C3%A1ficas)<br />
 
 ------------------------------------
