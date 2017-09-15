@@ -16,25 +16,27 @@
 
 ### 1.Introdução
 Este documento especifica os requisitos do site da empresa de monitoria Plano B Monitoria, fornecendo aos desenvolvedores as informações necessárias para o projeto e implementação, assim como para a realização de testes e homologação do sítio.<br />
-#### 1.1 Visão geral do documento
+
+### 1.1 Visão geral do documento
 Além desta seção introdutória, as seções seguintes estão organizadas como descrito abaixo.<br />
 1. 	Seção 2 – Descrição geral do sistema: Descreve de forma abrangente todo o conteúdo inserido dentro do sítio que será desenvolvido, clarificando seu escopo e a finalidade do projeto.<br />
 2. 	Seção 3 – Requisitos funcionais : Específica todos os casos de uso do sistema, descrevendo os fluxos de eventos, prioridades, atores, entradas e saídas de cada caso de uso a ser implementado.<br />
 3. 	Seção 4 – Requisitos não-funcionais: Específica alguns dos requisitos não funcionais do sistema, divididos em requisitos de usabilidade, desempenho e requisitos de hardware e software.<br />
 4. 	Seção 5 – Referências: Apresenta referências para outros documentos utilizados para a confecção deste documento.<br />
-#### 1.2 Convenções, termos e abreviações
+
+### 1.2 Convenções, termos e abreviações
 
 RF: Requisito funcional
 RNF: Requisito não funcional
 
-###### 1.2.1     Identificação dos requisitos
+### 1.2.1     Identificação dos requisitos
 Por convenção, a referência a requisitos é feita através do nome da subseção onde eles estão descritos, seguidos do identificador do requisito, de acordo com a especificação a seguir:<br />
 [nome da subseção. identificador do requisito]<br />
 
 Por exemplo, o requisito funcional [Recuperação de dados.RF016] deve estar descrito em uma subseção chamada “Recuperação de dados”, em um bloco identificado pelo número [RF016]. Já o requisito não-funcional [Confiabilidade.NF08] deve estar descrito na seção de requisitos não-funcionais de Confiabilidade, em um bloco identificado por [NF08].
 Os requisitos devem ser identificados com um identificador único. A numeração inicia com o identificador [RF01] ou [NF01] e prossegue sendo incrementada à medida que forem surgindo novos requisitos.<br />
 
-###### 1.2.2     Prioridades dos requisitos
+### 1.2.2     Prioridades dos requisitos
 Para estabelecer a prioridade dos requisitos, nas seções 3 e 4, foram adotadas as denominações “essencial”, “importante” e “desejável”.
 5. 	Essencial é o requisito sem o qual o sistema não entra em funcionamento. Requisitos essenciais são requisitos imprescindíveis, que têm que ser implementados impreterivelmente.
 6. 	Importante é o requisito sem o qual o sistema entra em funcionamento, mas de forma não satisfatória. Requisitos importantes devem ser implementados, mas, se não forem, o sistema poderá ser implantado e usado mesmo assim.
