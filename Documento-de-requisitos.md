@@ -29,14 +29,14 @@ Além desta seção introdutória, as seções seguintes estão organizadas como
 RF: Requisito funcional
 RNF: Requisito não funcional
 
-### 1.2.1     Identificação dos requisitos
+#### 1.2.1     Identificação dos requisitos
 Por convenção, a referência a requisitos é feita através do nome da subseção onde eles estão descritos, seguidos do identificador do requisito, de acordo com a especificação a seguir:<br />
 [nome da subseção. identificador do requisito]<br />
 
 Por exemplo, o requisito funcional [Recuperação de dados.RF016] deve estar descrito em uma subseção chamada “Recuperação de dados”, em um bloco identificado pelo número [RF016]. Já o requisito não-funcional [Confiabilidade.NF08] deve estar descrito na seção de requisitos não-funcionais de Confiabilidade, em um bloco identificado por [NF08].
 Os requisitos devem ser identificados com um identificador único. A numeração inicia com o identificador [RF01] ou [NF01] e prossegue sendo incrementada à medida que forem surgindo novos requisitos.<br />
 
-### 1.2.2     Prioridades dos requisitos
+#### 1.2.2     Prioridades dos requisitos
 Para estabelecer a prioridade dos requisitos, nas seções 3 e 4, foram adotadas as denominações “essencial”, “importante” e “desejável”.
 5. 	Essencial é o requisito sem o qual o sistema não entra em funcionamento. Requisitos essenciais são requisitos imprescindíveis, que têm que ser implementados impreterivelmente.
 6. 	Importante é o requisito sem o qual o sistema entra em funcionamento, mas de forma não satisfatória. Requisitos importantes devem ser implementados, mas, se não forem, o sistema poderá ser implantado e usado mesmo assim.
