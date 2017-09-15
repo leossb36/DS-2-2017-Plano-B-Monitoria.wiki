@@ -7,7 +7,7 @@
 ------------------------------------
 
  1. [Introdução](#1introdu%C3%A7%C3%A3o)<br />
- 2. [Project Model Canvas](#2project-model-canvas)
+ 2. [Project Model Canvas](#2project-model-canvas)<br />
  3. [Referências bibliográficas](#2refer%C3%AAncias-bibliogr%C3%A1ficas)<br />
 
 ------------------------------------
