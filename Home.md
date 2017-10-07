@@ -1,7 +1,10 @@
 ## Sobre
 
 ## Repositório de Trabalho
-Este repositório é destinado ao Plano B Monitoria. Aplicação que será desenvolvida pelos alunos de Desenvolvimento de software da Universidade de Brasilia. 
+Este repositório é destinado ao Plano B Monitoria. Aplicação que será desenvolvida pelos alunos de Desenvolvimento de software da Universidade de Brasilia.
+
+## Trello 
+Como solicitado pela disciplina aqui está o link para o trello do nosso grupo [trello](https://trello.com/b/gCTVyLIA/ds-plano-b-monitoria) 
 
 ## Equipe de Desenvolvimento
 
