@@ -3,10 +3,12 @@
 
 -----------------
 
-# Primeira fase
 
-* [__Documentação__](https://github.com/leossb36/DS-2-2017-Plano-B-Monitoria/wiki/Documenta%C3%A7%C3%A3o)
 
-# Segunda fase
+* [__Documentação de Requisitos__](https://github.com/leossb36/DS-2-2017-Plano-B-Monitoria/wiki/Documento-de-requisitos)
 
-* [__App-code__]()
+* [__Cronograma__](https://github.com/leossb36/DS-2-2017-Plano-B-Monitoria/wiki/Cronograma)
+
+* [__Modelagem de banco de dados__](https://github.com/leossb36/DS-2-2017-Plano-B-Monitoria/wiki/Modelagem-do-Banco-de-Dados)
+
+* [__Pojetic Model Canvas__](https://github.com/leossb36/DS-2-2017-Plano-B-Monitoria/wiki/Project-Model-Canvas)
