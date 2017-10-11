@@ -1,5 +1,6 @@
 ## Sobre
-
+A Plano B Monitoria é um idéia criada por alunos da Universidade de Brasília que possui um intuito de ajudar alunos do ensino médio a obter um maior desempenho nas provas, tanto para graduação quanto para prestação de vestibulares agendados e afins. Em virtude da amplitude deste projeto e para maior interatividade, foi dada a oportunidade de criar um web app, com a finalidade de ampliar a comunicação e publicar as disponibilidades de serviços da Plano B Monitoria. O web app consiste em informar o cliente sobre eventos referentes a area abordada, disponibilizar serviços, orçamentos e gestão de clientes.
+  
 ## Repositório de Trabalho
 Este repositório é destinado ao Plano B Monitoria. Aplicação que será desenvolvida pelos alunos de Desenvolvimento de software da Universidade de Brasilia.
 
