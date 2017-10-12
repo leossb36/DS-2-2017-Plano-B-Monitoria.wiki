@@ -1,5 +1,5 @@
 
-### [Home](https://github.com/leossb36/DS-2-2017-Plano-B-Monitoria/wiki/home)
+![planob](https://user-images.githubusercontent.com/26796127/31473992-4bce01ce-aece-11e7-9c20-91f8e1b98b81.png)
 
 -----------------
 
