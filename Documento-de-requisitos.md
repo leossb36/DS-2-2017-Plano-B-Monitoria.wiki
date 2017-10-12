@@ -2,7 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 --------- | ------ | ------- | -------
-10/09/2017 | 0.1| Criação do documento | Leonardo Dos Santos, João Vitor Ramos, Lucas Gomes, Thiago Ferreira, Vinícius Edwardo, Davi Dantas |
+10/09/2017 | 0.1 | Criação do documento | Leonardo Dos Santos, João Vitor Ramos, Lucas Gomes, Thiago Ferreira, Vinícius Edwardo, Davi Dantas |
+11/10/2017 | 0.2 | Ajustando template da documentação | Leonardo Dos Santos |
 
 ------------------------------------
 
