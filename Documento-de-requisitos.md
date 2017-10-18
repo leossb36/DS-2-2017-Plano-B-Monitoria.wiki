@@ -154,6 +154,15 @@ Entradas ou pré-condições: Nenhuma.
  
 Saídas ou pós-condição: Página do site especificada para a disponibilização das informações.
 
+#### [RF11] Manter usuário
+Descrição do RF: Este caso de uso permite a criação, edição e exclusão de um usuário.
+ 
+Prioridade: Essencial.
+ 
+Entradas ou pré-condições: Dados do usuário
+ 
+Saídas ou pós-condição: O usuário é criado, editado ou excluído.
+
 ### 4.Requisitos não-funcionais
  
 #### [RNF01] Usabilidade
