@@ -21,5 +21,4 @@ Como solicitado pela disciplina aqui está o link para o trello do nosso grupo [
 | Vinícius Edwardo Pereira Oliveira | viniciusoliv26@gmail.com | [viniciused26](https://github.com/viniciused26) |
 | Leonardo Dos Santos Silva Barreiros | leossb36@gmail.com | [leossb36](https://github.com/leossb36) |
 | Thiago Ferreira | thiagoiferreira@outlook.com | [TPFChaos](https://github.com/TPFChaos) |
-| Alisson Orlando Teixeira de Souza | alisson.teixeira@live.com | [alissonteixeira](https://github.com/alissonteixeira) |
 | William Elias Alves | williameliasalves@gmail.com | [williamelias](https://github.com/williamelias) |
